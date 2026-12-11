@@ -4,3 +4,5 @@ dist/
 *.tsbuildinfo
 *.tar.gz
 .reports/
+.pnpm-store/
+.pnpm-config/

@@ -56,7 +56,10 @@ small {
   pointer-events: none;
 }
 .interface button,
-.interface a {
+.interface a,
+.interface .car-select-card,
+.interface .track-card,
+.interface .summary-pill {
   pointer-events: auto;
 }
 .phase-menu {
